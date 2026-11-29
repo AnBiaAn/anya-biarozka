@@ -12,7 +12,6 @@
 - [Articles by Anya Biaro](https://www.anyabiaro.com/articles/): The full article index.
 - [The Changing Architecture of Digital Products](https://www.anyabiaro.com/articles/the-interface-is-no-longer-the-product/): How AI-native products change interaction design, business models and product economics.
 - [The Hidden Cost of Fragmented Knowledge in the Age of AI](https://www.anyabiaro.com/articles/hidden-cost-of-fragmented-knowledge/): How connected knowledge supports product development and intelligent systems.
-- [How do you make a DeFi deposit flow feel trustworthy?](https://www.anyabiaro.com/articles/trustworthy-defi-deposit-ux/): Design lessons from the Cap deposit experience.
 - [Why do teams struggle to apply a design system?](https://www.anyabiaro.com/articles/why-teams-struggle-to-apply-design-systems/): How journey patterns help distributed teams apply design systems.
 
 ## Case studies
