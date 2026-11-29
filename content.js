@@ -166,6 +166,6 @@ window.siteContent = {
   socials: [
     { label: "LinkedIn", href: "https://www.linkedin.com/in/anyabiaro" },
     { label: "X", href: "https://x.com/anyabiaro" },
-    { label: "Behance", href: "https://www.behance.net/Biarozka" }
+    { label: "Behance", href: "https://www.behance.net/anyabiaro" }
   ]
 };
