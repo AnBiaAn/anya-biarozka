@@ -1,0 +1,22 @@
+# Anya Biaro
+
+> Anya Biaro is a Berlin-based design and engineering partner. She works with founders and product teams on product strategy, UX/UI, design systems, prototyping and AI-native products.
+
+## About
+
+- [Homepage](https://www.anyabiaro.com/): Services, selected work, articles, and frequently asked questions.
+- [About Anya Biaro](https://www.anyabiaro.com/about/): Background, consulting and design expertise, selected work, workshops, and contact details.
+
+## Articles
+
+- [Articles by Anya Biaro](https://www.anyabiaro.com/articles/): The full article index.
+- [The Changing Architecture of Digital Products](https://www.anyabiaro.com/articles/the-interface-is-no-longer-the-product/): How AI-native products change interaction design, business models and product economics.
+- [The Hidden Cost of Fragmented Knowledge in the Age of AI](https://www.anyabiaro.com/articles/hidden-cost-of-fragmented-knowledge/): How connected knowledge supports product development and intelligent systems.
+- [How do you make a DeFi deposit flow feel trustworthy?](https://www.anyabiaro.com/articles/trustworthy-defi-deposit-ux/): Design lessons from the Cap deposit experience.
+- [Why do teams struggle to apply a design system?](https://www.anyabiaro.com/articles/why-teams-struggle-to-apply-design-systems/): How journey patterns help distributed teams apply design systems.
+
+## Case studies
+
+- [Pulse Mindfulness](https://www.anyabiaro.com/work/pulse-mindfulness/): Anya Biaro’s product design case study on smart-ring onboarding, haptic guidance and daily mindfulness practices.
+- [Audi Brand Appearance](https://www.anyabiaro.com/work/audi-design-system/): How responsive customer journeys helped global teams apply Audi’s design system.
+- [Cap](https://www.anyabiaro.com/work/cap/): Product design for an on-chain credit web app, including deposit and staking flows and protocol transparency.
