@@ -930,7 +930,6 @@ body main[data-view="home"] :is(.hero h1,.case-cover .show-cover h3,.ab2-main h2
 </style>
 <style>
 .rv,.rv.in,.duo .pic.rv{opacity:1;transform:none;transition:none}
-.ar-col>.ar-native-audio{display:block;width:100%;margin-bottom:2rem}
 </style>
 </head>
 <body>
@@ -947,7 +946,14 @@ body main[data-view="home"] :is(.hero h1,.case-cover .show-cover h3,.ab2-main h2
   <p class="ar-meta rv"><span class="ar-cat">AI &amp; knowledge architecture</span><span>Updated <time datetime="2026-11-25">25 Nov 2026</time></span><span>5 min read</span></p>
   <h1 class="rv">The Hidden Cost of Fragmented Knowledge in the Age of AI</h1><p class="ar-sub rv">Why knowledge architecture is becoming fundamental to personal productivity, business growth and the development of intelligent products.</p>
   <div class="ar-by rv"><img src="/img/portrait.webp?v=2" alt="Anya Biaro"><div><b>Anya Biaro</b><span>Design &amp; Engineering Partner · Berlin</span></div></div>
-  <audio class="ar-native-audio" controls preload="none" aria-label="Listen to this article" src="/audio/article-fragmented-knowledge.mp3"></audio>
+  <div class="ar-listen rv">
+   <div class="arl-row">
+    <button type="button" class="arl-play" aria-label="Play the audio version of this article"><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5.8v12.4c0 .6.7 1 1.2.6l9.6-6.2c.5-.3.5-1 0-1.3L9.7 5.1c-.5-.3-1.2 0-1.2.7z"/></svg><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="5.5" width="3.4" height="13" rx="1"/><rect x="13.6" y="5.5" width="3.4" height="13" rx="1"/></svg></button>
+    <div class="arl-track"><span class="arl-cur">0:00</span><input class="arl-bar" type="range" min="0" max="845" step="0.1" value="0" aria-label="Audio position"><span class="arl-left">-14:05</span></div>
+    <div class="arl-speeds" role="group" aria-label="Playback speed"><button type="button" data-r="1" aria-pressed="true">1×</button><button type="button" data-r="1.25" aria-pressed="false">1.25×</button><button type="button" data-r="1.5" aria-pressed="false">1.5×</button><button type="button" data-r="2" aria-pressed="false">2×</button></div>
+   </div>
+   <audio preload="none" src="/audio/article-fragmented-knowledge.mp3"></audio>
+  </div>
   <video class="ar-video" width="2382" height="938" autoplay muted loop playsinline aria-label="Emergence animation">
    <source src="/video/Emergence_2382x938.mp4" type="video/mp4">
   </video>
@@ -993,6 +999,25 @@ document.querySelectorAll('.faqx').forEach(group=>{
  items.forEach(d=>{d.dataset.state=d.open?'open':'closed';d.querySelector('summary').addEventListener('click',e=>{e.preventDefault();if(document.body.classList.contains('ed-on'))return;
   if(isOpen(d))close(d);else{items.forEach(x=>x!==d&&isOpen(x)&&close(x));open(d)}})});
 });
+</script>
+<script id="article-audio-player">
+(function(){document.querySelectorAll('.ar-listen').forEach(function(w){var a=w.querySelector('audio'),b=w.querySelector('.arl-play'),bar=w.querySelector('.arl-bar'),cur=w.querySelector('.arl-cur'),left=w.querySelector('.arl-left'),len=w.querySelector('.arl-len'),sb=w.querySelectorAll('.arl-speeds button');var r=1,drag=false,pend=null;
+function D(){return a.duration||+bar.max}
+function f(t){t=Math.max(0,Math.round(t));return (t/60|0)+':'+('0'+t%60).slice(-2)}
+function paint(){var d=D(),v=+bar.value;bar.style.setProperty('--p',(v/d*100)+'%');cur.textContent=f(v/r);left.textContent='-'+f((d-v)/r);if(len)len.textContent=Math.max(1,Math.round(d/r/60))+' min'}
+b.addEventListener('click',function(){if(a.paused){a.playbackRate=r;a.play().catch(function(){})}else a.pause()});
+a.addEventListener('play',function(){w.classList.add('is-playing');b.setAttribute('aria-label','Pause the audio version of this article')});
+a.addEventListener('pause',function(){w.classList.remove('is-playing');b.setAttribute('aria-label','Play the audio version of this article')});
+a.addEventListener('loadedmetadata',function(){bar.max=a.duration;a.playbackRate=r;if(pend!=null){a.currentTime=pend;pend=null}paint()});
+a.addEventListener('timeupdate',function(){if(!drag){bar.value=a.currentTime;paint()}});
+a.addEventListener('ended',function(){a.currentTime=0;bar.value=0;paint()});
+bar.addEventListener('input',function(){drag=true;paint()});
+bar.addEventListener('change',function(){drag=false;if(a.readyState<1){pend=+bar.value;a.preload='metadata';a.load()}else a.currentTime=+bar.value});
+sb.forEach(function(x){x.addEventListener('click',function(){r=+x.dataset.r;a.playbackRate=r;sb.forEach(function(y){y.setAttribute('aria-pressed',y===x?'true':'false')});paint()})});
+var page=w.closest('main[data-view]');
+if(page)addEventListener('hashchange',function(){setTimeout(function(){if(!page.classList.contains('on')&&!a.paused)a.pause()},80)});
+paint();
+})})();
 </script>
 </body>
 </html>
