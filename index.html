@@ -988,6 +988,7 @@ header.nav a.nav-email{display:grid;place-items:center;align-self:center;width:4
 
 /* home FAQ: centred heading, white rounded rows, smooth one-at-a-time accordion */
 #faq .faqwrap{display:block}
+@media(min-width:1024px){#faq > .faqwrap{padding-inline:calc(clamp(36px,13vw,260px) + clamp(32px,3vw,48px))}}
 #faq h2{text-align:center;margin:0 0 clamp(32px,4vw,56px);font-family:var(--site-font);font-weight:500;font-size:clamp(28px,4vw,44px);letter-spacing:-.02em;line-height:1.15}
 .faqx{display:flex;flex-direction:column;gap:8px}
 .faqx details{background:none;border:1px solid #dddbd4;border-radius:18px;padding:0;transition:box-shadow .35s ease}
