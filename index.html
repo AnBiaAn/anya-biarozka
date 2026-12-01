@@ -1047,7 +1047,7 @@ html:has(main.pz.on),body:has(main.pz.on){background:#fff}
 .cap-ab-top .pz-h2{margin:0}
 .cap-ab-top .pz-body{margin:0}
 .cap-ab-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,1.6vw,24px);margin-top:clamp(32px,4vw,56px)}
-.cap-ab-card{position:relative;margin:0;border-radius:clamp(20px,2.4vw,36px);overflow:hidden;aspect-ratio:1/1.3;display:flex;flex-direction:column;padding:clamp(24px,3vw,44px) clamp(24px,3vw,44px) 0}
+.cap-ab-card{position:relative;margin:0;border-radius:clamp(20px,2.4vw,36px);overflow:hidden;aspect-ratio:1/1.02;display:flex;flex-direction:column;padding:clamp(24px,3vw,44px) clamp(24px,3vw,44px) 0}
 .cap-ab-a{background:#e6e5e7;color:#111}
 .cap-ab-b{background:linear-gradient(135deg,#5d7bd8 0%,#7f9cec 45%,#a9bdf3 75%,#dfe6fb 100%);color:#fff}
 .cap-ab-card h4{font-family:var(--site-font);font-weight:400;font-size:clamp(20px,1.8vw,26px);letter-spacing:-.01em;margin:0 0 12px}
@@ -1056,8 +1056,7 @@ html:has(main.pz.on),body:has(main.pz.on){background:#fff}
 .cap-ab-img{flex:1;display:flex;align-items:flex-end;justify-content:center;margin-top:clamp(20px,2.4vw,36px);min-height:0}
 .cap-ab-img img{display:block;width:min(78%,440px);max-height:100%;height:auto;object-fit:contain;object-position:bottom}
 .cap-ab-card .cap-ab-img{position:relative;align-self:stretch}
-.cap-ab-card .cap-ab-img img{position:absolute;left:50%;bottom:clamp(8px,1vw,16px);transform:translateX(-50%);height:100%;width:auto;max-width:none;max-height:none}
-.cap-ab-b .cap-ab-img img{height:92%}
+.cap-ab-card .cap-ab-img img{position:absolute;left:50%;bottom:0;transform:translateX(-50%);height:100%;width:auto;max-width:100%;max-height:none}
 @media(max-width:900px){.cap-ab-top{grid-template-columns:1fr}.cap-ab-grid{grid-template-columns:1fr}}
 
 /* Cap end-to-end flow */
@@ -1420,12 +1419,12 @@ body main[data-view="home"] :is(.hero h1,.case-cover .show-cover h3,.ab2-main h2
    <div class="cap-ab-grid">
     <figure class="cap-ab-card cap-ab-a rv">
      <figcaption><h4>A. Full disclosure</h4><p>Transparent, but too much information competed with the primary action.</p></figcaption>
-     <div class="cap-ab-img"><img src="img/cap-option-a-updated.webp" width="1800" height="1800" alt="Option A: swap screen showing every transaction detail" loading="lazy"></div>
+     <div class="cap-ab-img"><img src="img/cap-option-a-screen.webp" width="840" height="1300" alt="Option A: swap screen showing every transaction detail" loading="lazy"></div>
     </figure>
     <figure class="cap-ab-card cap-ab-b rv">
      <span class="cap-ab-tag">Chosen</span>
      <figcaption><h4>B. From → To</h4><p>Kept both sides visible and used a familiar exchange pattern.</p></figcaption>
-     <div class="cap-ab-img"><img src="img/cap-option-b-updated.webp" width="1800" height="1800" alt="Option B: From–To swap screen with Review button" loading="lazy"></div>
+     <div class="cap-ab-img"><img src="img/cap-option-b-screen.webp" width="840" height="1300" alt="Option B: From–To swap screen with Review button" loading="lazy"></div>
     </figure>
    </div>
   </section>
