@@ -929,7 +929,14 @@ body main[data-view="home"] :is(.hero h1,.case-cover .show-cover h3,.ab2-main h2
 }
 @media(max-width:760px){
  header.nav{padding-top:env(safe-area-inset-top,0px)}
- .nav-blur{height:calc(130px + env(safe-area-inset-top,0px))}
+ .nav-blur{
+  height:calc(130px + env(safe-area-inset-top,0px));
+  background:linear-gradient(to bottom,#f5f4f0 0px,rgba(245,244,240,.78) env(safe-area-inset-top,0px),rgba(245,244,240,.48) calc(env(safe-area-inset-top,0px) + 48px),transparent 100%);
+  -webkit-backdrop-filter:blur(24px);backdrop-filter:blur(24px);
+  -webkit-mask-image:linear-gradient(#000 0%,#000 58%,transparent 100%);
+  mask-image:linear-gradient(#000 0%,#000 58%,transparent 100%);
+ }
+ .nav-blur i{display:none}
 }
 </style>
 <style>
