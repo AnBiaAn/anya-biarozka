@@ -2,7 +2,7 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Pulse Mindfulness Smart Ring and iOS App | Anya Biaro</title>
 <meta name="description" content="How Anya Biaro led UX and UI design for the Pulse Mindfulness smart ring and iOS app, from Bluetooth onboarding to haptic guidance and daily reflection.">
 <meta name="robots" content="max-image-preview:large">
@@ -926,6 +926,22 @@ body :is(main.pz[data-view="cap"],main.pz[data-view="pulse"],body.pulse-page mai
 body main[data-view="home"] :is(.hero h1,.case-cover .show-cover h3,.ab2-main h2,#hwh,#faqh),body .contact h2{
  font-family:var(--site-font)!important;
  font-weight:400!important;
+}
+@media(max-width:760px){
+ header.nav{padding-top:env(safe-area-inset-top,0px)}
+ .nav-blur{height:calc(130px + env(safe-area-inset-top,0px))}
+}
+@media(max-width:760px){
+ #pulse-c1 .pz-2.pz-gap{align-items:start}
+ #pulse-c1 .pz-2>.pz-panel.pz-check{
+  aspect-ratio:auto!important;grid-template-columns:minmax(0,1fr);align-content:start;
+ }
+ .pz-partner .pz-notes.pz-notes-pair{padding-inline:16px;gap:10px}
+ .pz-partner .pz-notes.pz-notes-pair>div{
+  box-sizing:border-box;width:min(168px,calc((100% - 10px)/2));aspect-ratio:1/1;
+  padding:10px;font-size:clamp(11px,3.2vw,13px);line-height:1.25;
+ }
+ .pz-partner .pz-notes.pz-notes-pair small{margin-bottom:6px}
 }
 </style>
 <style>

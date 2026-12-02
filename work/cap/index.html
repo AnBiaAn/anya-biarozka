@@ -2,7 +2,7 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Cap DeFi Product Design Case Study | Anya Biaro</title>
 <meta name="description" content="How Anya Biaro designed Cap’s on-chain credit web app, including deposit and staking flows, protocol transparency, and a reusable component library.">
 <meta name="robots" content="max-image-preview:large">
@@ -927,6 +927,10 @@ body :is(main.pz[data-view="cap"],main.pz[data-view="pulse"],body.pulse-page mai
 body main[data-view="home"] :is(.hero h1,.case-cover .show-cover h3,.ab2-main h2,#hwh,#faqh),body .contact h2{
  font-family:var(--site-font)!important;
  font-weight:400!important;
+}
+@media(max-width:760px){
+ header.nav{padding-top:env(safe-area-inset-top,0px)}
+ .nav-blur{height:calc(130px + env(safe-area-inset-top,0px))}
 }
 </style>
 <style>
