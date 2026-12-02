@@ -785,6 +785,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 .ar-head h1{font-weight:400;font-size:clamp(44px,6vw,88px);letter-spacing:-.035em;line-height:1;margin:0}
 .ar-head p{max-width:46ch;margin:22px 0 0;font-size:clamp(17px,1.35vw,20px);color:var(--mute);line-height:1.5}
 .ar-index > .wrap,#writing > .wrap,.home-about > .wrap,#faq > .faqwrap{padding-inline:clamp(36px,13vw,260px)}
+@media(max-width:600px){#writing > .wrap,.home-about > .wrap,#faq > .faqwrap{padding-inline:20px}}
 .ar-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,5vw,80px) clamp(24px,3vw,48px);list-style:none;margin:0;padding:0 0 clamp(60px,8vw,120px)}
 .ar-list a{display:flex;flex-direction:column;align-items:flex-start;gap:12px;height:100%;text-decoration:none;color:inherit}
 .ar-list a:hover{text-decoration:none}
@@ -1233,7 +1234,7 @@ body main[data-view="home"] :is(.hero h1,.case-cover .show-cover h3,.ab2-main h2
 
  <section class="wrap">
   <div class="show show-cover home-teaser" id="heroShow">
-   <video muted loop playsinline preload="none" poster="/img/homepage-teaser-poster.jpg" width="1920" height="1080" aria-label="Anya Biaro portfolio teaser">
+   <video autoplay muted loop playsinline poster="/img/homepage-teaser-poster.jpg" width="1920" height="1080" aria-label="Anya Biaro portfolio teaser">
     <source src="/video/homepage-teaser-sq2.mp4" type="video/mp4">
    </video>
    <button type="button" hidden>Play teaser</button>
@@ -1243,7 +1244,6 @@ body main[data-view="home"] :is(.hero h1,.case-cover .show-cover h3,.ab2-main h2
     const teaser = document.getElementById('heroShow');
     const video = teaser.querySelector('video');
     const button = teaser.querySelector('button');
-    const motion = matchMedia('(prefers-reduced-motion: reduce)');
     const play = () => video.play().catch(() => {});
     const updateLabel = () => {
      button.textContent = video.paused ? 'Play teaser' : 'Pause teaser';
@@ -1251,9 +1251,8 @@ body main[data-view="home"] :is(.hero h1,.case-cover .show-cover h3,.ab2-main h2
     video.addEventListener('play', updateLabel);
     video.addEventListener('pause', updateLabel);
     button.addEventListener('click', () => video.paused ? play() : video.pause());
-    motion.addEventListener('change', () => { if (motion.matches) video.pause(); });
     button.hidden = false;
-    if (!motion.matches) play();
+    updateLabel();
    })();
   </script>
  </section>
