@@ -847,7 +847,6 @@ html:has(main.pz.on),body:has(main.pz.on){background:#fff}
 @media(max-width:760px){.cap-journey-lead br{display:none}}
 .cap-journey-panel{margin-top:clamp(24px,2vw,36px);background:#ebebeb;border-radius:clamp(20px,2.4vw,36px);overflow:hidden}
 .cap-journey-scroll{overflow-x:auto;scrollbar-width:none;padding:clamp(16px,2vw,32px)}
-.cap-journey-scroll::-webkit-scrollbar{display:none}
 .cap-journey-svg{display:block;width:100%;min-width:880px;height:auto;font-family:var(--site-font)}
 
 /* Cap trade-offs */
@@ -948,9 +947,20 @@ body main[data-view="home"] :is(.hero h1,.case-cover .show-cover h3,.ab2-main h2
   max-width:none;object-fit:contain;
  }
  .cap-journey-scroll>.cap-journey-svg{min-width:0}
+ /* Place Safari's transient scrollbar below the visible diagram. */
+ .mobile-screen-pan,.cap-journey-scroll{
+  --scrollbar-clip:16px;
+  box-sizing:content-box;padding:0 0 var(--scrollbar-clip);
+  margin-block-end:calc(-1 * var(--scrollbar-clip));
+  clip-path:inset(0 0 var(--scrollbar-clip) round var(--diagram-radius,0px));
+ }
+ .mobile-screen-pan{--diagram-radius:clamp(14px,1.6vw,22px)}
+ .mobile-screen-pan>img,.cap-journey-scroll>.cap-journey-svg{height:calc(100% - var(--scrollbar-clip))}
 }
-.diagram-scroll-track{position:relative;height:4px;margin-top:10px;border-radius:99px;background:#deddda}
-.diagram-scroll-track span{position:absolute;top:0;bottom:0;border-radius:inherit;background:#8a8985}
+.mobile-screen-pan{scrollbar-width:none}
+:is(.mobile-screen-pan,.cap-journey-scroll)::-webkit-scrollbar{display:none;width:0;height:0}
+.diagram-scroll-track{position:relative;height:1px;margin-block-start:6px;margin-inline:48px;border-radius:99px;background:#e8e7e5}
+.diagram-scroll-track span{position:absolute;top:0;bottom:0;border-radius:inherit;background:#a9a8a5}
 @media(min-width:761px){.diagram-scroll-track{display:none}}
 </style>
 <style>
