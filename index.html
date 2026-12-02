@@ -610,7 +610,9 @@ main.pz .cap-constraints-grid h3{font-size:clamp(18px,1.65vw,24px);font-weight:5
  .audi-research-notes li{padding:12px;font-size:14px}
 }
 @container (max-width:520px){
- .audi-research-notes{grid-template-columns:1fr}
+ .audi-research-visual>img{width:220%;max-width:none;margin-inline-start:-60%}
+ .audi-research-notes{grid-template-columns:minmax(0,224px);justify-content:center}
+ .audi-research-notes li{box-sizing:border-box;aspect-ratio:1}
 }
 
 .pz-flow-image video{display:block;width:100%;height:auto}
