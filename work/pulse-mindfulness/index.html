@@ -943,6 +943,17 @@ body main[data-view="home"] :is(.hero h1,.case-cover .show-cover h3,.ab2-main h2
  }
  .pz-partner .pz-notes.pz-notes-pair small{margin-bottom:6px}
 }
+@media(max-width:760px){
+ .mobile-screen-pan,.cap-journey-scroll{
+  position:relative;width:100%;aspect-ratio:1;overflow-x:auto;overflow-y:hidden;
+  overscroll-behavior-x:contain;
+ }
+ .mobile-screen-pan>img,.cap-journey-scroll>.cap-journey-svg{
+  position:absolute;inset:0 auto auto 0;display:block;width:auto;height:100%;
+  max-width:none;object-fit:contain;
+ }
+ .cap-journey-scroll>.cap-journey-svg{min-width:0}
+}
 </style>
 <style>
 .rv,.rv.in,.duo .pic.rv{opacity:1;transform:none;transition:none}
@@ -1002,12 +1013,12 @@ body main[data-view="home"] :is(.hero h1,.case-cover .show-cover h3,.ab2-main h2
 
   <section class="pz-sec" id="pulse-onboarding">
    <div class="pz-half rv in"><h3 class="pz-lab">The first onboarded experience</h3><p class="pz-body">The onboarding experience covers initial device pairing and all key edge cases, including the ring not being found, connection failures, firmware updates, and the user’s first interaction with the device.</p></div>
-   <div class="pz-img pz-flow-image rv in"><img src="/img/pulse-onboarding-diagram.webp" alt="Onboarding flow map: pairing, failures, firmware update and first mindful moment" loading="lazy"></div>
+   <div class="pz-img pz-flow-image rv in mobile-screen-pan" tabindex="0" role="region" aria-label="Onboarding flow map: pairing, failures, firmware update and first mindful moment"><img src="/img/pulse-onboarding-diagram.webp" alt="Onboarding flow map: pairing, failures, firmware update and first mindful moment" loading="lazy"></div>
   </section>
 
   <section class="pz-sec" id="pulse-states">
    <div class="pz-2 rv in"><div><h3 class="pz-lab">Exploration and trade-off</h3><p class="pz-body">Pulse needed to support two core behaviours: passive haptic guidance through Mindfulness Mode and active practice through Sessions. These became the home screen’s primary actions, while connection and battery remained visible but secondary. Device issues surfaced only when action was required.</p></div><div><h3 class="pz-lab">Building reliability across device states</h3><p class="pz-body">I designed for reliability across every device state, from connection and firmware updates to interruptions, troubleshooting, and recovery.</p></div></div>
-   <div class="pz-img rv in" style="margin-top:40px"><img src="/img/pulse-case-device-states.webp" alt="Pulse app screens for successful pairing, ring not found, troubleshooting, firmware update and reconnecting" loading="lazy"></div>
+   <div class="pz-img rv in mobile-screen-pan" style="margin-top:40px" tabindex="0" role="region" aria-label="Pulse app screens for successful pairing, ring not found, troubleshooting, firmware update and reconnecting"><img src="/img/pulse-case-device-states.webp" alt="Pulse app screens for successful pairing, ring not found, troubleshooting, firmware update and reconnecting" loading="lazy"></div>
   </section>
 
   <section class="pz-sec pz-2 pz-stretch" id="pulse-c2">
@@ -1030,12 +1041,12 @@ body main[data-view="home"] :is(.hero h1,.case-cover .show-cover h3,.ab2-main h2
 
   <section class="pz-sec" id="pulse-core">
    <div class="pz-half rv in"><h3 class="pz-lab">Designing the core product flows</h3><p class="pz-body">The dashboard brings Pulse’s core experiences into one place. Users can set or update a personal intention, customise the vibration and frequency of Mindfulness Mode, and explore guided Meditation, Focus and Soothing sessions.</p></div>
-   <div class="pz-img pz-flow-image rv in"><img src="/img/pulse-core-flows-diagram.webp" alt="Core product flow map: sessions, Mindfulness Mode and sleep settings" loading="lazy"></div>
+   <div class="pz-img pz-flow-image rv in mobile-screen-pan" tabindex="0" role="region" aria-label="Core product flow map: sessions, Mindfulness Mode and sleep settings"><img src="/img/pulse-core-flows-diagram.webp" alt="Core product flow map: sessions, Mindfulness Mode and sleep settings" loading="lazy"></div>
   </section>
 
   <section class="pz-sec">
    <div class="pz-half rv in"><h3 class="pz-lab">From intention to daily practice</h3><p class="pz-body">The core experience allows users to set a personal intention, configure haptic guidance, begin a guided session, and schedule when the ring should remain inactive during sleep.</p></div>
-   <div class="pz-img pz-flow-image rv in"><img src="/img/pulse-daily-practice.webp" alt="Pulse app screens for setting an intention, starting meditation and scheduling sleep hours" loading="lazy"></div>
+   <div class="pz-img pz-flow-image rv in mobile-screen-pan" tabindex="0" role="region" aria-label="Pulse app screens for setting an intention, starting meditation and scheduling sleep hours"><img src="/img/pulse-daily-practice.webp" alt="Pulse app screens for setting an intention, starting meditation and scheduling sleep hours" loading="lazy"></div>
   </section>
 
   <section class="pz-sec pz-2 pz-stretch" id="pulse-c3">
@@ -1060,7 +1071,7 @@ body main[data-view="home"] :is(.hero h1,.case-cover .show-cover h3,.ab2-main h2
 
   <section class="pz-sec">
    <div class="pz-2 rv in"><div><h3 class="pz-lab">The trade-off</h3><p class="pz-body">Content libraries, notifications, and streaks could increase engagement but conflicted with Pulse’s purpose. Instead, retention centred on useful haptic signals, reflection, and increasing personalisation, not time spent in the app.</p></div><div><p class="pz-body" style="margin-top:22px">Core controls, device management, intentions and learning courses shipped with the product. Daily journaling launched through the premium subscription, while shared experiences remained a future concept.</p></div></div>
-   <div class="pz-img pz-flow-image rv in"><img src="/img/pulse-trade-off-diagram.webp" alt="My Journey, journaling and Mindfulness flow map" loading="lazy"></div>
+   <div class="pz-img pz-flow-image rv in mobile-screen-pan" tabindex="0" role="region" aria-label="My Journey, journaling and Mindfulness flow map"><img src="/img/pulse-trade-off-diagram.webp" alt="My Journey, journaling and Mindfulness flow map" loading="lazy"></div>
   </section>
  </div>
 
@@ -1072,7 +1083,7 @@ body main[data-view="home"] :is(.hero h1,.case-cover .show-cover h3,.ab2-main h2
  <div class="wrap">
   <section class="pz-sec">
    <div class="pz-half rv in"><h2 class="pz-caps">Testing two paths to purchase</h2><p class="pz-body pz-big">Pre-order data identified two core audiences: wellness-focused women and busy professionals. We created a dedicated value proposition for each group while directing both to the same product page and order flow.</p></div>
-   <div class="pz-img pz-flow-image rv in"><img src="/img/pulse-purchase-paths.webp" alt="Target 1 and Target 2 landing pages leading to one order page" loading="lazy"></div>
+   <div class="pz-img pz-flow-image rv in mobile-screen-pan" tabindex="0" role="region" aria-label="Target 1 and Target 2 landing pages leading to one order page"><img src="/img/pulse-purchase-paths.webp" alt="Target 1 and Target 2 landing pages leading to one order page" loading="lazy"></div>
   </section>
 
   <section class="pz-sec pz-project-links" id="pulse-results">

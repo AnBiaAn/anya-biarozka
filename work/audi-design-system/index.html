@@ -931,6 +931,17 @@ body main[data-view="home"] :is(.hero h1,.case-cover .show-cover h3,.ab2-main h2
  header.nav{padding-top:env(safe-area-inset-top,0px)}
  .nav-blur{height:calc(130px + env(safe-area-inset-top,0px))}
 }
+@media(max-width:760px){
+ .mobile-screen-pan,.cap-journey-scroll{
+  position:relative;width:100%;aspect-ratio:1;overflow-x:auto;overflow-y:hidden;
+  overscroll-behavior-x:contain;
+ }
+ .mobile-screen-pan>img,.cap-journey-scroll>.cap-journey-svg{
+  position:absolute;inset:0 auto auto 0;display:block;width:auto;height:100%;
+  max-width:none;object-fit:contain;
+ }
+ .cap-journey-scroll>.cap-journey-svg{min-width:0}
+}
 </style>
 <style>
 .rv,.rv.in,.duo .pic.rv{opacity:1;transform:none;transition:none}
@@ -1006,7 +1017,7 @@ body main[data-view="home"] :is(.hero h1,.case-cover .show-cover h3,.ab2-main h2
 
   <section class="pz-sec" id="audi-onboarding">
    <div class="pz-half rv in"><span class="pz-chip">User Flow</span><p class="pz-body">We structured the reference experience around a complete user journey, defining the information hierarchy, key actions, navigation and responsive behaviour at each stage.</p></div>
-   <div class="pz-img pz-flow-image rv in"><img src="/img/audi-user-flow.png" alt="Audi user flow from the campaign and sign-in through vehicle exploration and the smartwatch arrival notification" loading="lazy"></div>
+   <div class="pz-img pz-flow-image rv in mobile-screen-pan" tabindex="0" role="region" aria-label="Audi user flow from the campaign and sign-in through vehicle exploration and the smartwatch arrival notification"><img src="/img/audi-user-flow.png" alt="Audi user flow from the campaign and sign-in through vehicle exploration and the smartwatch arrival notification" loading="lazy"></div>
   </section>
 
   <div class="pz-img pz-flow-image rv in" id="audi-video">
