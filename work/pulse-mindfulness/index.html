@@ -969,6 +969,10 @@ body main[data-view="home"] :is(.hero h1,.case-cover .show-cover h3,.ab2-main h2
  .mobile-screen-pan{--diagram-radius:clamp(14px,1.6vw,22px)}
  .mobile-screen-pan>img,.cap-journey-scroll>.cap-journey-svg{height:calc(100% - var(--scrollbar-clip))}
 }
+@media(max-width:760px){
+ .pulse-subscription-layout{row-gap:0}
+ .pulse-subscription-layout>.pz-col{margin-block-start:clamp(16px,2.2vw,28px)}
+}
 .mobile-screen-pan{scrollbar-width:none}
 :is(.mobile-screen-pan,.cap-journey-scroll)::-webkit-scrollbar{display:none;width:0;height:0}
 .diagram-scroll-track{position:relative;height:3px;margin-block-start:6px;margin-inline:48px;border-radius:99px;background:#e8e7e5}
@@ -1081,7 +1085,7 @@ body main[data-view="home"] :is(.hero h1,.case-cover .show-cover h3,.ab2-main h2
 
   <section class="pz-sec">
    <div class="pz-half rv in"><h3 class="pz-lab">The business problem</h3><p class="pz-body">Because the ring works quietly in the background, the app needed to provide value beyond setup and device management. We developed three layers of continued engagement: everyday haptic guidance, daily reflection and premium personalisation.</p></div>
-   <div class="pz-23" style="margin-top:40px">
+   <div class="pz-23 pulse-subscription-layout" style="margin-top:40px">
     <div class="pz-img zoom rv in mobile-screen-pan" style="background:none" tabindex="0" role="region" aria-label="Pulse subscription screen montage"><img src="/img/pulse-business-problem.webp" alt="My Journey, Pulse+ paywall and shared modes screens" loading="lazy"></div>
     <div class="pz-col">
      <ol class="pz-layers rv stg in"><li><b>1. Everyday wearable interaction</b><p>Users valued receiving haptic reminders without interrupting their activity or opening the app.</p></li><li><b>2. Daily journaling and reflection</b><p>Research showed that journaling helps connect mindfulness with personal goals. A lightweight journal let users reflect on their state and intentions, revealing which practices worked best over time.</p></li><li><b>3. Premium personalisation</b><p>We developed a premium proposition for further validation, including multiple active intentions, guided learning courses and Pulse+ shared haptic experiences.</p></li></ol>
