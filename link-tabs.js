@@ -1,21 +1,21 @@
 (() => {
-  function openInNewTab(link) {
+  const siteHosts = new Set([location.hostname, 'anyabiaro.com', 'www.anyabiaro.com']);
+
+  function openExternalLinkInNewTab(link) {
     const href = link.getAttribute('href')?.trim();
     if (!href || href.startsWith('#') || link.hasAttribute('download')) return;
 
-    const destination = new URL(href, document.baseURI);
-    const current = new URL(location.href);
-    if (!['https:', 'http:'].includes(destination.protocol)) return;
-    if (destination.hash && destination.origin === current.origin &&
-        destination.pathname === current.pathname && destination.search === current.search) return;
+    const destination = URL.canParse(href, document.baseURI) ? new URL(href, document.baseURI) : null;
+    if (!destination || !['https:', 'http:'].includes(destination.protocol) ||
+        siteHosts.has(destination.hostname)) return;
 
     link.target = '_blank';
     link.relList.add('noopener');
   }
 
-  document.querySelectorAll('a[href]').forEach(openInNewTab);
+  document.querySelectorAll('a[href]').forEach(openExternalLinkInNewTab);
   document.addEventListener('click', (event) => {
     const link = event.target.closest?.('a[href]');
-    if (link) openInNewTab(link);
+    if (link) openExternalLinkInNewTab(link);
   }, true);
 })();
