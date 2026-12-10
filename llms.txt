@@ -14,6 +14,8 @@
 - [The Hidden Cost of Fragmented Knowledge in the Age of AI](https://www.anyabiaro.com/articles/hidden-cost-of-fragmented-knowledge/): How connected knowledge supports product development and intelligent systems.
 - [Why do teams struggle to apply a design system?](https://www.anyabiaro.com/articles/why-teams-struggle-to-apply-design-systems/): How journey patterns help distributed teams apply design systems.
 
+- [From Static Brands to Generative Systems](https://www.anyabiaro.com/articles/generative-branding-systems/): How generative branding changes creative infrastructure, production and brand organisation.
+
 ## Case studies
 
 - [Pulse Mindfulness](https://www.anyabiaro.com/work/pulse-mindfulness/): Anya Biaro’s product design case study on smart-ring onboarding, haptic guidance and daily mindfulness practices.
